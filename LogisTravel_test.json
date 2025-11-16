@@ -1,0 +1,23 @@
+{
+  "OrderID": 1025,
+  "Address": "Av. San Martín 245, Zapala, Neuquén",
+  "Status": "En proceso",
+  "Articles": [
+    {
+      "Dangerous": true,
+      "Name": "Batería de litio 12V",
+      "Quantity": 2
+    },
+    {
+      "Name": "Cable de red Cat6",
+      "Quantity": 5,
+      "Dangerous": false
+    },
+    {
+      "Name": "Transformador 220V/12V",
+      "Quantity": 1,
+      "Dangerous": false
+    }
+  ],
+  "ExitKey": "Escape"
+}
